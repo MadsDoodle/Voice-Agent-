@@ -1,0 +1,32 @@
+# Core dependencies
+pyaudio==0.2.13
+numpy==1.24.3
+openai-whisper==20231117
+pyttsx3==2.90
+pyobjc>=10.1  # Required for pyttsx3 on macOS
+
+# Audio processing
+pydub==0.25.1
+
+# Web requests
+aiohttp==3.9.1
+
+# Optional: OpenAI
+openai==1.3.0
+
+# Optional: Anthropic Claude
+# anthropic==0.7.0
+
+# Optional: Ollama (local LLM)
+# ollama==0.1.0
+
+# Optional: Spotify
+# spotipy==2.23.0
+
+# Optional: Google Docs
+# google-api-python-client==2.108.0
+# google-auth-httplib2==0.2.0
+# google-auth-oauthlib==1.2.0
+
+# Environment variables
+python-dotenv==1.0.0
